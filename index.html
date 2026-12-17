@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOMESTAY GIÓ NÚI</title>
+</head>
+<body>
+    <header>
+        <h1>HOMESTAY GIÓ NÚI</h1>
+        <h2>Xem phòng trống & Đặt phòng nhanh chóng</h2>
+    </header>
+    <main>
+        <hr>
+        <p>
+            <label for="danh-sach-phong">DANH SÁCH PHÒNG (TỐI ĐA 6 NGƯỜI/PHÒNG)</label>
+            <ol>
+                <li><strong>Phòng đồi thông </strong>- Giá: 800.000đ/đêm</li>
+                <li><strong>Phòng máy bay </strong>- Giá: 1.200.000đ/đêm</li>
+                <li><strong>Phòng gia đình view núi </strong>- Giá: 1.800.000đ/đêm</li>
+            </ol>
+        </p>
+        <form aciton="dat-phong" method="post">
+            <p>
+                <label for="ho-ten">Họ tên</label>
+                <input type="text" id="ho-ten" name="ho_ten" required>
+            </p>
+            <p>
+                <label for="so-dien-thoai">Số điện thoại</label>
+                <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" required>
+            </p>
+            <p>
+                <label for="ngay-nhan-phong">Ngày nhận phòng</label>
+                <input type="date" id="ngay-nhan-phong" name="ngay_nhan_phong" required>
+            </p>
+            <p>
+                <label for="ngay-tra-phong">Ngày trả phòng</label>
+                <input type="date" id="ngay-tra-phong" name="ngay_tra_phong" required>
+            </p>
+            <p>
+                <label for="so-nguoi">Số người</label>
+                <input type="number" id="so-nguoi" name="so_nguoi" min="1" max="6" value="1" required>
+            </p>
+            <p>
+                <label for="loai-phong">Loại phòng</label>
+                <select id="loai-phong" name="loai_phong">
+                    <option value="phong-doi-thong">Phòng đồi thông</option>
+                    <option value="phong-may-bay">Phòng máy bay</option>
+                    <option value="phong-gia-dinh-view-nui">Phòng gia đình view núi</option>
+                </select>
+            </p>
+             <p>
+      <label for="ghi-chu">Lời dặn thêm (ăn chay, giường phụ...):</label><br>
+      <textarea id="ghi-chu" rows="3" maxlength="150" placeholder="Không bắt buộc"></textarea>
+    </p>
+            <p>
+                <button type="submit">Đặt phòng</button>
+                <button type="reset">Nhập lại</button>
+            </p>
+        </form>
+    </main>
+    <footer>
+        <p>
+
+        </p>
+    </footer>
+</body>
+</html>
